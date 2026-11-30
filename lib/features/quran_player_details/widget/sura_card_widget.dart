@@ -2,17 +2,18 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:test/core/color_manager.dart';
 
-class QuranPlayerCardWidget extends StatelessWidget {
+class SuraCardWidget extends StatelessWidget {
   final String suraNumber;
   final String suraName;
-  final bool isPlaying;
+  // final bool isPlaying;
   final VoidCallback? onTap;
 
-  const QuranPlayerCardWidget({
+  const SuraCardWidget({
     super.key,
     required this.suraNumber,
     required this.suraName,
-    required this.isPlaying,
+    // required this.isPlaying,
+
     this.onTap,
   });
 

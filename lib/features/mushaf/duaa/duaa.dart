@@ -19,7 +19,7 @@ class DuaaScreen extends StatelessWidget {
             CardWidget(
               iconSize: 22,
               img: 'assets/images/vec14.svg',
-              title: 'أدعية الحج والعمرة',
+              readerName: 'أدعية الحج والعمرة',
               onTap: () {},
             ),
           ],

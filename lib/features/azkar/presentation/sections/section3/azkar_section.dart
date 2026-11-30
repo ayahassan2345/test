@@ -29,7 +29,7 @@ class AzkarSection extends StatelessWidget {
               itemBuilder: (context, index) {
                 return CardWidget(
                   img: 'assets/images/vec22.svg',
-                  title: data[index].category,
+                  readerName: data[index].category,
                   arrowBack: Icons.arrow_forward_ios_outlined,
                   onTap: () {
                     Navigator.push(

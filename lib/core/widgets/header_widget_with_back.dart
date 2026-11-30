@@ -6,14 +6,18 @@ import 'package:test/core/utils.dart';
 
 class HeaderWidgetWithBack extends StatelessWidget {
   final String headerTitle;
-
-  const HeaderWidgetWithBack({super.key, required this.headerTitle});
+  final void Function()? onPressed;
+  const HeaderWidgetWithBack({
+    super.key,
+    required this.headerTitle,
+    this.onPressed,
+  });
 
   @override
   Widget build(BuildContext context) {
     return Row(
       children: [
-        buildArrowBack(context),
+        buildArrowBack(context: context, onPressed: onPressed),
         Expanded(
           child: Center(
             child: Text(
@@ -31,7 +35,10 @@ class HeaderWidgetWithBack extends StatelessWidget {
     );
   }
 
-  Container buildArrowBack(BuildContext context) {
+  Container buildArrowBack({
+    required BuildContext context,
+    required void Function()? onPressed,
+  }) {
     return Container(
       margin: EdgeInsets.only(right: 8),
       height: 40,
@@ -42,9 +49,7 @@ class HeaderWidgetWithBack extends StatelessWidget {
         color: ColorManager.white,
       ),
       child: IconButton(
-        onPressed: () {
-          Navigator.pop(context);
-        },
+        onPressed: onPressed,
         icon: Icon(Icons.arrow_back_ios_new, size: 20),
         color: Colors.grey,
       ),

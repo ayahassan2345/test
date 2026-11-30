@@ -26,7 +26,7 @@ class _AzanScreenState extends State<AzanScreen> {
             Gap(20),
             CardWidget(
               img: 'assets/images/vec13.svg',
-              title: 'محمد رفعت',
+              readerName: 'محمد رفعت',
               onTap: () {
                 showWidget = true;
                 setState(() {});

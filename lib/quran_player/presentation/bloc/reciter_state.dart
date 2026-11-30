@@ -7,10 +7,11 @@ class SuccessReciterState extends ReciterState {}
 class ErrorReciterState extends ReciterState {}
 
 class PlayReciterState extends ReciterState {}
-// class ChangeIndicatorState extends ReciterState {}
 
-// class MuteRadioState extends ReciterState {}
-//L
-// class NextSuraState extends ReciterState {}
+class SliderPositionUpdated extends ReciterState {
+  final Duration position;
 
-// class PreviosSuraState extends ReciterState {}
+  SliderPositionUpdated({required this.position});
+}
+
+class ClosePlayerReciterState extends ReciterState;

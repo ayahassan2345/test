@@ -4,7 +4,7 @@ import 'package:test/core/api_constant.dart';
 import 'package:test/core/services/dio_provider.dart';
 import 'package:test/quran_player/data/model/reciter_model/reciter_model.dart';
 
-class RadioRepository {
+class AudioLibRepository {
   // static Future<RadioModel?> getRadio() async {
   //   try {
   //     var res = await DioProvider.get(path: ApiConstant.radio);

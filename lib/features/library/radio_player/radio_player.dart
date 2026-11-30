@@ -18,7 +18,7 @@ class RadioPlayerScreen extends StatelessWidget {
             Gap(20),
             CardWidget(
               img: 'assets/images/vec9.svg',
-              title: 'اذاعة القران الكريم (القاهرة)',
+              readerName: 'اذاعة القران الكريم (القاهرة)',
             ),
           ],
         ),

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:test/features/library/lib/sections/section1/lib_card_widget.dart';
-import 'package:test/quran_player/presentation/quran_readers/quran_readers.dart';
+import 'package:test/quran_player/presentation/readers/readers.dart';
 import 'package:test/features/library/radio_player/radio_player.dart';
 
 class LibCardSection extends StatelessWidget {
@@ -17,7 +17,7 @@ class LibCardSection extends StatelessWidget {
               context,
               MaterialPageRoute(
                 builder: (context) {
-                  return QuranReadersScreen();
+                  return ReadersScreen();
                 },
               ),
             );

@@ -5,7 +5,7 @@ import 'package:test/core/color_manager.dart';
 
 class CardWidget extends StatelessWidget {
   final String img;
-  final String title;
+  final String readerName;
   final Widget? icon;
   final IconData? arrowBack;
   final double? iconSize;
@@ -14,7 +14,7 @@ class CardWidget extends StatelessWidget {
   const CardWidget({
     super.key,
     required this.img,
-    required this.title,
+    required this.readerName,
     this.arrowBack,
     this.onTap,
     this.iconSize,
@@ -46,7 +46,7 @@ class CardWidget extends StatelessWidget {
           spacing: 8,
           children: [
             buildImg(img: img),
-            buildTitle(title: title),
+            buildTitle(title: readerName),
             SizedBox(child: icon),
             // Visibility(
             //   visible: arrowBack != null,

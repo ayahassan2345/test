@@ -100,45 +100,45 @@ class BottomSheetWidget extends StatelessWidget {
   }
 
   Widget slider(BuildContext context) {
-    return Directionality(
-      textDirection: TextDirection.rtl,
-      child: Row(
-        children: [
-          Text(
-            '0:01',
-            style: GoogleFonts.cairo(
-              fontSize: 16,
-              fontWeight: FontWeight.w300,
-              color: ColorManager.black,
-            ),
-          ),
-          const SizedBox(width: 12),
-          Expanded(
-            child: SliderTheme(
-              data: SliderTheme.of(context).copyWith(
-                trackHeight: 3,
-
-                activeTrackColor: const Color(0xffC9C8C6),
-                inactiveTrackColor: const Color(0xffC9C8C6),
-                thumbColor: ColorManager.slider,
-                thumbShape: const RoundSliderThumbShape(enabledThumbRadius: 8),
-
-                overlayShape: SliderComponentShape.noOverlay,
+      return Directionality(
+        textDirection: TextDirection.rtl,
+        child: Row(
+          children: [
+            Text(
+              '0:01',
+              style: GoogleFonts.cairo(
+                fontSize: 16,
+                fontWeight: FontWeight.w300,
+                color: ColorManager.black,
               ),
-              child: Slider(value: 0, min: 0, max: 1, onChanged: (value) {}),
             ),
-          ),
-          const SizedBox(width: 12),
-          Text(
-            '3:35',
-            style: GoogleFonts.cairo(
-              fontSize: 16,
-              fontWeight: FontWeight.w300,
-              color: ColorManager.black,
+            const SizedBox(width: 12),
+            Expanded(
+              child: SliderTheme(
+                data: SliderTheme.of(context).copyWith(
+                  trackHeight: 3,
+
+                  activeTrackColor: const Color(0xffC9C8C6),
+                  inactiveTrackColor: const Color(0xffC9C8C6),
+                  thumbColor: ColorManager.slider,
+                  thumbShape: const RoundSliderThumbShape(enabledThumbRadius: 8),
+
+                  overlayShape: SliderComponentShape.noOverlay,
+                ),
+                child: Slider(value: 0, min: 0, max: 1, onChanged: (value) {}),
+              ),
             ),
-          ),
-        ],
-      ),
-    );
+            const SizedBox(width: 12),
+            Text(
+              '3:35',
+              style: GoogleFonts.cairo(
+                fontSize: 16,
+                fontWeight: FontWeight.w300,
+                color: ColorManager.black,
+              ),
+            ),
+          ],
+        ),
+      );
   }
 }

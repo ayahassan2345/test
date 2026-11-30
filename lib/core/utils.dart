@@ -19,6 +19,4 @@ class Utils {
     spreadRadius: 1,
     offset: const Offset(0, 3),
   );
-
-  
 }

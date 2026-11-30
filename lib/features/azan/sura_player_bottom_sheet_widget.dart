@@ -7,12 +7,12 @@ class SuraPlayerBottomSheetWidget extends StatelessWidget {
   final String suraName;
   final void Function()? onPressed;
   final void Function()? onPressedNext;
-  final IconData icon;
+  // final IconData icon;
   const SuraPlayerBottomSheetWidget({
     super.key,
     required this.suraName,
     this.onPressed,
-    required this.icon,
+    // required this.icon,
     this.onPressedNext,
   });
 
@@ -71,10 +71,7 @@ class SuraPlayerBottomSheetWidget extends StatelessWidget {
     );
   }
 
-  Container playerButton({
-    required double height,
-    required double width,
-  }) {
+  Container playerButton({required double height, required double width}) {
     return Container(
       height: height,
       width: width,
@@ -84,7 +81,7 @@ class SuraPlayerBottomSheetWidget extends StatelessWidget {
       ),
       child: IconButton(
         onPressed: onPressed,
-        icon: Icon(icon),
+        icon: Icon(Icons.add),
         color: ColorManager.white,
       ),
     );

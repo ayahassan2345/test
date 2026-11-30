@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:test/features/azan/azan_screen.dart';
-import 'package:test/features/duaa/duaa.dart';
+import 'package:test/features/mushaf/duaa/duaa.dart';
 import 'package:test/features/qbla/qbla.dart';
 import 'package:test/features/sebha/sebha_screen.dart';
 import 'package:test/features/home/sections/section4/card_widget.dart';
