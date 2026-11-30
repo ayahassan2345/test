@@ -10,7 +10,7 @@ class PlayReciterState extends ReciterState {}
 // class ChangeIndicatorState extends ReciterState {}
 
 // class MuteRadioState extends ReciterState {}
-
+//L
 // class NextSuraState extends ReciterState {}
 
 // class PreviosSuraState extends ReciterState {}
